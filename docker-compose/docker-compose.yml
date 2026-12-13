@@ -30,7 +30,7 @@ services:
       context: ..
       dockerfile: ./docker/Dockerfile
       args:
-        RELEASE_VERSION: 9.0.2
+        RELEASE_VERSION: 9.3.1
     extra_hosts:
       - "host.docker.internal:host-gateway"
 
@@ -47,7 +47,7 @@ services:
       context: ..
       dockerfile: ./docker/Dockerfile
       args:
-        RELEASE_VERSION: 9.0.2
+        RELEASE_VERSION: 9.3.1
 
   visualizer:
     extends:

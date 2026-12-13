@@ -16,6 +16,7 @@ defmodule BlockScout.Mixfile do
       # start_permanent: config_env() == :prod,
       releases: [
         blockscout: [
+          mode: :interactive,
           applications: [
             block_scout_web: :permanent,
             ethereum_jsonrpc: :permanent,
